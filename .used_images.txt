@@ -19,3 +19,4 @@ images/photo 1.jpg
 images/photo 16.jpg
 images/photo 6.jpg
 images/photo 14.jpg
+images/photo 11.jpg
