@@ -7,3 +7,4 @@ images/photo 15.jpg
 images/photo 17.jpg
 images/photo 4.jpg
 images/photo 11.jpg
+images/photo 20.jpg
